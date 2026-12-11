@@ -197,7 +197,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   </div>
   <p class="sub hand" id="nowOpen" style="display:none;font-size:26px;color:var(--gold)">Most. 25 éve pont ebben a pillanatban.</p>
   <div class="envs" id="envs"></div>
-  <p class="sub" style="max-width:38ch;margin-top:8px">Ezen felül még vagy 100 opciónk van, ezek csak mai, random ötletek. De azt csináljuk, amit te szeretnél! Bármikor eltérhetünk ezektől.</p>
+  <p class="sub" style="max-width:38ch;margin-top:8px">Ezen felül még vagy 100 opciónk van, ezek csak mai, random ötletek. De azt csináljuk, amit te szeretnél! Bármikor eltérhetünk ezektől. Kicsit vadulhatunk is, de ezt majd megbeszéljük! 😏</p>
   <p class="sub hand" style="font-size:26px;color:var(--gold);max-width:30ch">Nekem az a lényeg, hogy boldognak lássalak.</p>
   <p class="sub" style="max-width:38ch">Majd beszéljünk róla, mit szeretnél.</p>
   <button class="btn" id="toEnd" style="display:none">Tovább</button>
@@ -271,6 +271,9 @@ button{font:inherit;color:inherit;cursor:pointer}
   .trio{width:min(90vw,380px);height:auto}
   .msg{font-size:14px;color:var(--mute);max-width:36ch;margin:0}
   .msg a{color:var(--gold)}
+  .surp{margin-top:16px;padding:20px 22px;max-width:420px;border:1.5px solid #ffc463aa;border-radius:18px;background:radial-gradient(120% 100% at 50% 0%,#ffc46326,#ffc46308);box-shadow:0 0 30px #ffc46333,inset 0 0 20px #ffc46314;animation:glo 2.6s ease-in-out infinite alternate}
+  @keyframes glo{to{box-shadow:0 0 46px #ffc46366,inset 0 0 24px #ffc46322}}
+  .big2{margin:8px 0;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(26px,7vw,34px);line-height:1.15;color:#fff2c9;text-wrap:balance}
   .gift{display:flex;align-items:center;gap:14px;max-width:420px;text-align:left;margin-top:10px;padding:14px 16px;border:1px solid #ffc46344;border-radius:14px;background:#ffc4630b}
   .gift svg{width:84px;flex:none}
   .gift .box{transform-origin:60px 104px;animation:wig 2.4s ease-in-out infinite}
@@ -284,8 +287,11 @@ button{font:inherit;color:inherit;cursor:pointer}
   </svg>
   <h2 class="final">Boldog születésnapot, Mini.</h2>
   <p class="sub">Nem kell döntened semmiről. Csak élvezd a napodat.</p>
-  <p class="hand" style="font-size:30px;color:var(--gold);margin:14px 0 0">És még valami…</p>
-  <p class="sub">Ha megérkezem munka után, hozok neked egy meglepetést. Hogy mi az? Az titok.</p>
+  <div class="surp">
+    <p class="hand" style="font-size:30px;color:var(--gold);margin:0">És még valami…</p>
+    <p class="big2">Ha megérkezem munka után, hozok neked egy meglepetést!</p>
+    <p class="sub" style="margin:0 auto">Hogy mi az? Az titok.</p>
+  </div>
   <p class="hand" style="font-size:24px;color:var(--mute);margin-top:10px">Csíny letudva.</p>
   <button class="btn ghost" id="again">Még egyszer elölről</button>
 </section>
@@ -389,7 +395,7 @@ $('#cake').addEventListener('click',e=>{
 /* borítékok – itt szerkeszthető a tartalom */
 const END='A nap végén: együtt alvás és kényeztetés.';
 const opts=[
- {t:'Mozi és vacsora',items:['Te választod ki a filmet.','Annyi nasi, amennyit csak szeretnél. Bármit választhatsz!','Utána vacsora egy jó helyen.',END],n:'Kéz a kézben, a sötétben.'},
+ {t:'Mozi és vacsora',items:['Te választod ki a filmet.','Annyi nasi, amennyit csak szeretnél. Bármit választhatsz!','Ha szoknyában vagy kényelmes cuccban jössz, a sötétben szeretnélek kielégíteni. 😏','Utána vacsora egy jó helyen.',END],n:'Kéz a kézben, a sötétben.'},
  {t:'Karácsonyi vásár',items:['Séta a karácsonyi vásárban.','Valami finom meleg ital, amihez kedved van.','Kürtőskalács és sok-sok fény.',END],n:'Teo is jöhet velünk, ha nem fél a sok embertől.'},
  {t:'Nasizós, összebújós filmezős este',items:['Otthon, puha takaró alatt.','Nasi, amit csak szeretnél.','Te választod a filmet (vagy hármat).',END],n:'Semmi rohanás, csak mi ketten.'}
 ].sort(()=>Math.random()-.5);
