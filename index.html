@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Boldog 25-öt, Anna</title>
-<meta name="claude:search" content="Interaktív születésnapi meglepetés oldal egy éjszakai, mécsesekkel teli jelenetben. A látogató egyenként elfújja a torta 25 mécsesét, elolvas egy rövid, fekete lyukas születésnapi levelet, végül a megadott időpontban kinyíló, lepecsételt borítékok közül kiválasztja a születésnapi programját. Sötét lila-fekete hangulat, piros pókliliom és egy fehér kiskutya.">
+<meta name="claude:search" content="Interaktív születésnapi meglepetés oldal egy éjszakai, mécsesekkel teli jelenetben. A látogató egyenként elfújja a torta 25 mécsesét, elolvas egy rövid születésnapi levelet, végül a megadott időpontban kinyíló, lepecsételt borítékok közül kiválasztja a születésnapi programját. Sötét lila-fekete hangulat, piros pókliliom és egy fehér kiskutya.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Caveat:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -61,7 +61,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <svg class="lily-mini" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#lily"/></svg>
   <p class="sub hand" style="font-size:26px;color:var(--gold)">Lumos.</p>
   <h1 class="big">Boldog születésnapot,<br>Mini!</h1>
-  <p class="sub">25 éves lettél. Ma minden rólad szól: legyen szép napod, sok nevetéssel, sok „Gyaaa”-val és egy csomó „de xD”-vel.</p>
+  <p class="sub">25 éves lettél. Ma minden rólad szól: legyen szép napod, sok nevetéssel és egy csomó „Gyaaa”-val.</p>
   <p class="sub" style="margin-top:4px">Mini, készítettem neked valamit. Csak lassan, egyesével.</p>
   <button class="btn" id="start">Kinyitom</button>
 </section>
@@ -107,7 +107,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   .paper .sig{font-family:Caveat,cursive;font-size:30px;text-align:right;margin:4px 0 0}
   .paper h2{font-size:32px;margin-bottom:12px;color:#4a1f5e}
   .joke{font-family:Caveat,cursive;font-size:24px;color:#a0172c}
-  .bh{width:min(80vw,300px);height:auto;margin-bottom:-6px}
+  .bh{width:min(60vw,210px);height:auto;margin-bottom:-6px}
   .spin{transform-origin:0 0;animation:wob 6s ease-in-out infinite alternate}
   @keyframes wob{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
   </style>
@@ -123,15 +123,12 @@ button{font:inherit;color:inherit;cursor:pointer}
   </svg>
   <div class="paper">
     <h2>Mini,</h2>
-    <p>25 évvel ezelőtt, ezen a napon létrejött valami nagyon különleges: egy fekete lyuk.</p>
-    <p>Kicsi volt, göndör és zöld szemű, és már akkor magába húzott mindent, ami a közelébe ment. A tudósok szerint ilyen nem létezik. A tudósok nem ismernek téged.</p>
-    <p>A fekete lyukakról azt mondják, hogy ami egyszer átlépi az eseményhorizontot, az onnan már nem jut ki. Én azt hittem, majd szépen elsétálok mellette, egy croissant-nal a kezemben. Hát nem.</p>
-    <p>Belőled még a fény sem tud elszökni, és mégis te vagy a legfényesebb dolog, amit ismerek. Ez fizikailag lehetetlen. Te ilyen vagy.</p>
-    <p>Behúzol, megforgatsz, néha szétszedsz, és én mégis maradok.</p>
+    <p>25 évvel ezelőtt, ezen a napon létrejött valami nagyon különleges: egy kis fekete lyuk. Göndör, zöld szemű, és mindent magába húz, ami a közelébe kerül. Engem is. Azt hittem, majd szépen elsétálok mellette egy croissant-nal a kezemben. Hát nem.</p>
+    <p>Szeretem benned a fényes dolgokat: a nevetésedet, a „Gyaaa”-t, ahogy rajzolsz, ahogy írsz. De a sötét és nehéz dolgokat is szeretem benned, mert az is te vagy.</p>
     <p class="joke">„Hülye.” — NEM HÜLYE!</p>
-    <p>Ma 25 éve lett a világegyetem egy kicsit sötétebb és sokkal érdekesebb. Ezt meg kell ünnepelni. Nem tárgyat adok neked, hanem időt. Velem. Kinyithatod a borítékokat, és amit kiválasztasz, az a tiéd.</p>
-    <p>A szüleidnek pedig köszönöm! Nélkülük ez a fekete lyuk nem jött volna létre.</p>
-    <p>Boldog születésnapot, kis fekete lyukam. Szeretlek.</p>
+    <p>Ma 25 éve lett a világ egy kicsit érdekesebb, és ezt meg kell ünnepelni. Nem tárgyat adok neked, hanem időt. Velem. Kinyithatod a borítékokat, és amit kiválasztasz, az a tiéd.</p>
+    <p>A szüleidnek pedig köszönöm! Nélkülük nem lennél itt.</p>
+    <p>Boldog születésnapot, Mini. Szeretlek.</p>
     <p class="sig">– V.</p>
   </div>
   <button class="btn" id="toEnv">Tovább</button>
@@ -190,8 +187,9 @@ button{font:inherit;color:inherit;cursor:pointer}
   @media(max-width:480px){.envs{grid-template-columns:repeat(2,minmax(0,1fr))!important}.env:last-child{grid-column:1/-1;width:calc(50% - 9px);justify-self:center}}
   #teo{width:120px;height:auto;margin-top:6px}
   </style>
-  <h2 style="font-size:clamp(30px,8vw,44px)">A mai programod</h2>
-  <p class="sub">Nem látszik, melyik borítékban mi van. Választhatsz egyet, de akár mindet is: akkor az egyik ma lesz, a másik egy másik napon. Ha nem tetszik, amit találsz, visszateheted.</p>
+  <h2 style="font-size:clamp(30px,8vw,44px)">A lehetőségeid</h2>
+  <p class="sub hand" style="font-size:26px;color:var(--gold)">Mindet választhatod, nem kell most döntened.</p>
+  <p class="sub" style="max-width:38ch">Nem kötelező ma egyiket sem megvalósítani, de szeretném. Csak szeretném, ha tudnád, hogy több lehetőséged is van, és ezen felül még sok közös tervem van veled. Örülnék, ha valamikor mindegyikre sor kerülne, és úgyis lesz rá időnk.</p>
   <div class="lock" id="lock">
     <p class="sub hand" style="font-size:26px;color:var(--gold)">Ez még zárva van.</p>
     <p class="sub">A borítékok akkor nyílnak ki, amikor 25 éve megszülettél: <b style="color:var(--gold)">11:15:11</b>-kor. Addig csak nézd őket, és találgass.</p>
@@ -199,6 +197,10 @@ button{font:inherit;color:inherit;cursor:pointer}
   </div>
   <p class="sub hand" id="nowOpen" style="display:none;font-size:26px;color:var(--gold)">Most. 25 éve pont ebben a pillanatban.</p>
   <div class="envs" id="envs"></div>
+  <p class="sub" style="max-width:38ch;margin-top:8px">Ezen felül még vagy 100 opciónk van, ezek csak mai, random ötletek. De azt csináljuk, amit te szeretnél! Bármikor eltérhetünk ezektől.</p>
+  <p class="sub hand" style="font-size:26px;color:var(--gold);max-width:30ch">Nekem az a lényeg, hogy boldognak lássalak.</p>
+  <p class="sub" style="max-width:38ch">Majd beszéljünk róla, mit szeretnél.</p>
+  <button class="btn" id="toEnd" style="display:none">Tovább</button>
   <svg id="teo" viewBox="0 0 120 90" aria-hidden="true"><use href="#teoDog"/></svg>
 </section>
 
@@ -215,16 +217,48 @@ button{font:inherit;color:inherit;cursor:pointer}
 .card .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .card .btn{color:#4a1f5e;border-color:#4a1f5e66;background:#4a1f5e12}
 .card .btn.pick{background:#4a1f5e;color:#ffe9b5;border-color:#4a1f5e}
+.bigenv{position:relative;width:min(78vw,300px);aspect-ratio:1.5;display:none}
+#modal.anim .bigenv{display:block;animation:fly 1s cubic-bezier(.2,.8,.3,1.15) both}
+#modal.anim .card{display:none}
+@keyframes fly{0%{transform:translate(-90vw,-70vh) rotate(-35deg) scale(.4);opacity:0}15%{opacity:1}65%{transform:translate(8px,10px) rotate(5deg) scale(1.03)}100%{transform:none}}
+.be-back,.be-front,.be-flap,.be-paper{position:absolute;inset:0;border-radius:8px}
+.be-back{background:linear-gradient(160deg,#e9d8b8,#cdb38c);box-shadow:0 24px 60px #000c}
+.be-paper{inset:8% 7% 6%;background:linear-gradient(#fbf4e6,#efe2c9);border-radius:4px;transition:transform .7s cubic-bezier(.3,1.4,.5,1);z-index:2;opacity:0}
+.flapopen .be-paper{opacity:1}
+.be-paper::before{content:"";position:absolute;left:14%;right:14%;top:18%;height:40%;background:repeating-linear-gradient(#0000 0 9px,#4a1f5e22 9px 10px)}
+.rise .be-paper{transform:translateY(-62%)}
+.be-front{z-index:3;background:linear-gradient(200deg,#e6d4b5,#c9ae86);clip-path:polygon(0 28%,50% 66%,100% 28%,100% 100%,0 100%);border-radius:0 0 8px 8px}
+.be-flap{z-index:4;height:62%;background:linear-gradient(160deg,#ead9bb,#cfb48c);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transition:transform .55s ease-in,z-index 0s .28s}
+.flapopen .be-flap{transform:perspective(700px) rotateX(180deg);z-index:1}
+.be-seal{position:absolute;left:50%;top:62%;width:58px;height:58px;margin:-29px;z-index:5}
+.be-seal i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f2455c,#9e1226 70%);box-shadow:0 2px 8px #0008;transition:transform .5s ease-in,opacity .5s .1s}
+.be-seal .h1{clip-path:polygon(0 0,55% 0,42% 40%,58% 62%,45% 100%,0 100%)}
+.be-seal .h2{clip-path:polygon(55% 0,100% 0,100% 100%,45% 100%,58% 62%,42% 40%)}
+.be-seal b{position:absolute;inset:0;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:26px;color:#ffd9de;transition:opacity .2s}
+.be-seal.glow i{animation:sg .5s ease-in-out 2 alternate}
+@keyframes sg{to{box-shadow:0 0 26px 8px #ffc463}}
+.crack .be-seal .h1{transform:translate(-40px,30px) rotate(-50deg);opacity:0}
+.crack .be-seal .h2{transform:translate(40px,34px) rotate(55deg);opacity:0}
+.crack .be-seal b{opacity:0}
+.spell{position:absolute;left:0;right:0;top:-54px;text-align:center;font-family:Caveat,cursive;font-size:36px;color:var(--gold);text-shadow:0 0 14px #ffc463aa;opacity:0}
+.crack .spell{animation:sp 1.3s ease-out forwards}
+@keyframes sp{0%{opacity:0;transform:translateY(10px) scale(.8)}30%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-24px)}}
+.card.unfold{transform-origin:50% 0;animation:unf .9s cubic-bezier(.2,.9,.3,1.1) both}
+@keyframes unf{0%{transform:perspective(900px) rotateX(-85deg) scaleY(.4);opacity:0}55%{opacity:1;transform:perspective(900px) rotateX(10deg)}100%{transform:none}}
 </style>
 <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
-  <div class="card">
-    <div class="hand" style="font-size:20px;color:#7a5a86">a borítékban ez állt:</div>
+  <div class="bigenv" id="bigenv" aria-hidden="true">
+    <div class="spell">Alohomora!</div>
+    <div class="be-back"></div><div class="be-paper"></div><div class="be-front"></div><div class="be-flap"></div>
+    <div class="be-seal" id="bseal"><i class="h1"></i><i class="h2"></i><b id="bnum">1</b></div>
+  </div>
+  <div class="card" id="mcard">
+    <div class="hand" style="font-size:20px;color:#7a5a86">egyik lehetőséged:</div>
     <h3 id="mt"></h3>
     <ul id="ml"></ul>
     <p class="note" id="mn"></p>
     <div class="row">
-      <button class="btn pick" id="pick">Ezt kérem</button>
-      <button class="btn" id="back">Visszateszem</button>
+      <button class="btn pick" id="back">Visszateszem a borítékba</button>
     </div>
   </div>
 </div>
@@ -248,23 +282,10 @@ button{font:inherit;color:inherit;cursor:pointer}
     <use href="#teoDog" transform="translate(130 80)"/>
     <g transform="translate(270 70)"><path d="M-30 30 q30 -60 60 0z" fill="#d8233b" opacity=".2"/><path d="M0 22 c-14 -16 -34 -2 -18 16 l18 18 l18 -18 c16 -18 -4 -32 -18 -16z" fill="#d8233b"/></g>
   </svg>
-  <h2 class="final">Megbeszéltük, Mini.</h2>
-  <p id="choice"></p>
-  <p class="sub">Szólj, hogy ezt választottad, a többit én intézem.</p>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
-    <button class="btn" id="copy">Üzenet másolása V.-nek</button>
-    <a class="btn ghost" id="mlink" href="https://m.me/The.Walentin" style="text-decoration:none;display:inline-flex;align-items:center">Messenger</a>
-  </div>
-  <p class="msg" id="copied">Másold ki, aztán küldd el nekem Messengeren: m.me/The.Walentin</p>
-  <div class="gift">
-    <svg viewBox="0 0 120 110" aria-hidden="true"><g class="box">
-      <rect x="18" y="48" width="84" height="56" rx="4" fill="#3a1d52"/><rect x="12" y="34" width="96" height="18" rx="4" fill="#4a2466"/>
-      <rect x="54" y="34" width="12" height="70" fill="#d8233b"/>
-      <path d="M60 34 C40 8 22 22 40 32z M60 34 C80 8 98 22 80 32z" fill="#d8233b"/><circle cx="60" cy="33" r="6" fill="#ff4d63"/></g>
-      <g fill="#ffc463"><circle cx="14" cy="18" r="2"><animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="106" cy="14" r="2.4"><animate attributeName="opacity" values="1;0;1" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="100" cy="44" r="1.6"><animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite"/></circle></g>
-    </svg>
-    <p><b class="hand">És még valami…</b>Ha megérkezem munka után, hozok neked egy meglepetést. Hogy mi az? Az titok.</p>
-  </div>
+  <h2 class="final">Boldog születésnapot, Mini.</h2>
+  <p class="sub">Nem kell döntened semmiről. Csak élvezd a napodat.</p>
+  <p class="hand" style="font-size:30px;color:var(--gold);margin:14px 0 0">És még valami…</p>
+  <p class="sub">Ha megérkezem munka után, hozok neked egy meglepetést. Hogy mi az? Az titok.</p>
   <p class="hand" style="font-size:24px;color:var(--mute);margin-top:10px">Csíny letudva.</p>
   <button class="btn ghost" id="again">Még egyszer elölről</button>
 </section>
@@ -353,7 +374,7 @@ pos.forEach(([x,y],i)=>{html+=`<g class="cd" id="c${i}" transform="translate(${x
 <path class="smoke" d="M0 -12 q-4 -6 0 -12 q4 -6 0 -12" stroke="#cbbbd6" stroke-width="1.4" fill="none"/></g>`});
 g.innerHTML=html;
 
-const quips=['Gyaaa!','de xD','fújj!','Lumos!','még!','hülye','NEM HÜLYE!','Gyaaa!'];
+const quips=['Gyaaa!','fújj!','Lumos!','még!','hülye','NEM HÜLYE!','Gyaaa!'];
 let left=25;const order=[...Array(25).keys()].sort(()=>Math.random()-.5);
 const pop=(txt,x,y)=>{const p=document.createElement('div');p.className='pop';p.textContent=txt;p.style.left=x+'px';p.style.top=y+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),1500)};
 $('#cake').addEventListener('click',e=>{
@@ -368,9 +389,9 @@ $('#cake').addEventListener('click',e=>{
 /* borítékok – itt szerkeszthető a tartalom */
 const END='A nap végén: együtt alvás és kényeztetés.';
 const opts=[
- {t:'Mozi és vacsora',items:['Te választod ki a filmet.','Annyi pattogatott kukorica, amennyit csak szeretnél.','Utána vacsora egy jó helyen.',END],n:'Kéz a kézben, a sötétben.'},
- {t:'Karácsonyi vásár és forralt bor',items:['Séta a karácsonyi vásárban.','Forralt bor (vagy kettő).','Kürtőskalács, fények, kesztyűs kezek.',END],n:'Gyaaa, hideg van! Majd én megmelegítelek.'},
- {t:'Mind a kettő',all:1,items:['Mozi és vacsora.','Karácsonyi vásár forralt borral.','Az egyik ma, a másik egy másik napon. Te döntöd el, melyik legyen az első.',END+' Mindkét alkalommal.'],n:'„Hülye vagy.” – NEM HÜLYE! Megérdemled.'}
+ {t:'Mozi és vacsora',items:['Te választod ki a filmet.','Annyi nasi, amennyit csak szeretnél. Bármit választhatsz!','Utána vacsora egy jó helyen.',END],n:'Kéz a kézben, a sötétben.'},
+ {t:'Karácsonyi vásár',items:['Séta a karácsonyi vásárban.','Valami finom meleg ital, amihez kedved van.','Kürtőskalács és sok-sok fény.',END],n:'Teo is jöhet velünk, ha nem fél a sok embertől.'},
+ {t:'Nasizós, összebújós filmezős este',items:['Otthon, puha takaró alatt.','Nasi, amit csak szeretnél.','Te választod a filmet (vagy hármat).',END],n:'Semmi rohanás, csak mi ketten.'}
 ].sort(()=>Math.random()-.5);
 const roman=['I.','II.','III.'];
 $('#envs').innerHTML=opts.map((o,i)=>`<button class="env" data-i="${i}" aria-label="${roman[i]} boríték"><span class="seal">${i+1}</span><span class="lab">${roman[i]} boríték</span></button>`).join('');
@@ -378,14 +399,22 @@ let cur=null,chosen=null;
 $('#envs').addEventListener('click',e=>{const b=e.target.closest('.env');if(!b)return;cur=opts[+b.dataset.i];b.classList.add('opened');
   $('#mt').textContent=cur.t;
   $('#ml').innerHTML=cur.items.map(x=>`<li>${x}</li>`).join('');
-  $('#mn').textContent=cur.n;$('#modal').classList.add('on');$('#pick').focus()});
-$('#back').addEventListener('click',()=>$('#modal').classList.remove('on'));
-$('#pick').addEventListener('click',()=>{chosen=cur;$('#modal').classList.remove('on');
-  $('#choice').textContent=chosen.all?'Mind a kettőt választottad: az egyik ma, a másik máskor.':`Ezt választottad: ${chosen.t}`;show('s4')});
+  $('#mn').textContent=cur.n;$('#bnum').textContent=+b.dataset.i+1;openLetter()});
+let timers=[];
+function openLetter(){const m=$('#modal'),e=$('#bigenv'),c=$('#mcard');timers.forEach(clearTimeout);timers=[];
+  c.classList.remove('unfold');e.className='bigenv';$('#bseal').classList.remove('glow');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){m.className='on';$('#back').focus();return}
+  m.className='on anim';void e.offsetWidth;
+  const at=(ms,f)=>timers.push(setTimeout(f,ms));
+  at(1000,()=>$('#bseal').classList.add('glow'));
+  at(1550,()=>{e.classList.add('crack');const r=$('#bseal').getBoundingClientRect();sparkle(r.left+r.width/2,r.top+r.height/2,18)});
+  at(2000,()=>e.classList.add('flapopen'));
+  at(2500,()=>e.classList.add('rise'));
+  at(3300,()=>{m.classList.remove('anim');c.classList.add('unfold');const r=c.getBoundingClientRect();sparkle(r.left+r.width/2,r.top+20,22);$('#back').focus()});
+}
+$('#back').addEventListener('click',()=>{$('#modal').className=''});
+$('#toEnd').addEventListener('click',()=>show('s4'));
 
-$('#copy').addEventListener('click',async()=>{const txt=chosen?(chosen.all?'Mind a kettőt kérem! 🎂 Mozi és vacsora, meg karácsonyi vásár. NEM HÜLYE!':`Ezt választottam: ${chosen.t} 🎂`):'';
-  try{await navigator.clipboard.writeText(txt);$('#copied').textContent='Kimásolva. Most küldd el nekem Messengeren: m.me/The.Walentin'}
-  catch{$('#copied').textContent=`Írd meg nekem ezt: „${txt}” – m.me/The.Walentin`}});
 
 /* pókháló: sugarak a jobb felső sarokból, köztük spirál */
 {
@@ -401,7 +430,7 @@ const th=$('#thread'),sb=$('#spBody');let y=0,target=0,t0=performance.now();
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const home=()=>Math.min(innerHeight*.32,260);
 setTimeout(()=>{target=home()},done);
-const lines=['szia, Mini!','Gyaaa!','de xD','szövök neked','boldog szülinapot!','NEM HÜLYE!','hülye'];
+const lines=['szia, Mini!','Gyaaa!','szövök neked','boldog szülinapot!','NEM HÜLYE!','hülye'];
 sb.addEventListener('click',e=>{target=target>20?6:home();pop(lines[Math.floor(Math.random()*lines.length)],e.clientX,e.clientY-10)});
 const step=t=>{const bob=target>20&&!rm?Math.sin((t-t0)/700)*6:0;y+=(target+bob-y)*(rm?1:.035);th.style.height=Math.max(0,y)+'px';requestAnimationFrame(step)};
 requestAnimationFrame(step);
@@ -410,10 +439,10 @@ requestAnimationFrame(step);
 /* időzár: 2026. december 11., 11:15:11 (budapesti idő, UTC+1) */
 {
 const UNLOCK=Date.UTC(2026,11,11,10,15,11);
-const preview=location.hash==='#elonezet';
+const preview=location.hash==='#elonezet'||location.hash==='#boritekok';
 const pad=n=>String(n).padStart(2,'0');
 const tick=()=>{const left=UNLOCK-Date.now();
-  if(left<=0||preview){$('#lock').style.display='none';$('#envs').classList.remove('locked');if(!preview)$('#nowOpen').style.display='block';return}
+  if(left<=0||preview){$('#lock').style.display='none';$('#toEnd').style.display='inline-block';$('#envs').classList.remove('locked');if(!preview)$('#nowOpen').style.display='block';return}
   $('#envs').classList.add('locked');
   const t=Math.floor(left/1000);$('#h').textContent=pad(Math.floor(t/3600));$('#m').textContent=pad(Math.floor(t/60)%60);$('#sx').textContent=pad(t%60);setTimeout(tick,1000-(Date.now()%1000))};
 tick();
@@ -421,6 +450,7 @@ $('#glim').innerHTML=Array.from({length:16},()=>`<i style="left:${(Math.random()
 }
 
 $('#start').addEventListener('click',()=>show('s1'));
+if(location.hash==='#boritekok'||location.hash==='#lehetosegek')show('s3');
 /* csillagkép: szív alakú, 7 csillag */
 {
 const Q=[
